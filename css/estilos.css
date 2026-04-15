@@ -19,13 +19,7 @@ header {
 }
 
 
-#logo img {
-    width: 80px;      
-    height: auto;
-    display: block;
-    margin-top: 2px;  
-    
-}
+
 
 
 header  a {
@@ -81,17 +75,18 @@ nav ul li a:hover {
     display: block;
 }
 #contenedor {
-    width: 95%; 
+    max-width: 1000px; 
+    width: 90%;        
     margin: 40px auto; 
     border: 2px solid #000000; 
     padding: 40px; 
     overflow: hidden; 
     background-color: #afb3db;
-    border-radius: 0px; 
 }
 #gerente {
     float: left;
-    width: 45%;           
+    width: 30%; 
+    text-align: center;
 }
 #gerente p {
     text-align: center;
@@ -99,17 +94,17 @@ nav ul li a:hover {
     font-size: 14px;
 }
 #gerente img {
-    width: 250px;     
-    border: 5px solid #000500;      
-    margin-left: auto;      
-    margin-right: auto;     
-    margin-bottom: 10px;    
-    display: block;         
+    width: 150px;       
+    height: 200px;      
+    object-fit: cover; 
+    border: 3px solid black; 
+    display: block;
+    margin: 0 auto 10px;
 }
 
 #datos {
     float: right;
-    width: 45%;           
+    width: 65%; 
 }
 #datos p {
     margin-bottom: 15px; 
@@ -118,11 +113,10 @@ nav ul li a:hover {
 }
 
 #tienda {
-    width: 1000px;           
-    margin: 40px auto;     
-    border: none;           
-    background-color: transparent; 
-    text-align: center;     
+    max-width: 1100px;   
+    width: 90%;
+    margin: 40px auto;
+    text-align: center;
 }
 
 #tienda p {
@@ -199,4 +193,81 @@ footer p {
     height: auto;     
     display: block;
     margin: 20px auto;
+}
+
+/* GALERIA*/
+.gale1 {
+    width: 1050px;       
+    margin: 30px auto;   
+    overflow: hidden;    
+    background-color: #ece5ee;
+    padding: 20px;
+    display: block;
+}
+.Textopro{
+    float: left;
+    
+}
+
+.laptop {
+    float: left;
+    width: 30%;  
+    height: 600px; 
+    margin: 15px;  
+    background-color: rgb(255, 254, 255); 
+    border: 2px solid #000046;
+    padding: 10px;
+    box-sizing: border-box; 
+}
+.laptop:hover {
+    border: 2px solid #06d8fd; 
+}
+.laptop h3 {
+    color: #f8cc05;
+    margin-bottom: 10px;
+}
+
+.Foto {
+    display: block;
+    margin: 10px auto;      
+    width: 90%;             
+    height: 150px;
+    object-fit: contain;    
+    float: none;
+}
+
+.precio {
+    font-weight: bold;
+    color: #2e05e4; 
+    font-size: 20px;
+}
+
+.definicion ul {
+    margin: 0;
+    padding: 0;
+    list-style: none; 
+}
+
+.definicion {
+    border:none;
+    margin-top: 14px;          
+    padding: 5px;
+    overflow: hidden;      
+}
+
+.Textopro {
+    text-align: center;
+    font-size: 15px;
+    margin-top: 10px;
+    float: none; 
+}
+.cantidad-bloque {
+    text-align: center;
+    margin-top: 10px;
+    margin-left: 0; 
+}
+.canti {
+    width: 50px;
+    padding: 5px;
+    border: 1px solid #04f54c;
 }
